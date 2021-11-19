@@ -3,6 +3,7 @@ This is my first priority because we already have a search backend and bad or go
 
 ## Polish the current backend search
 I need to improve the current search to help our users to find what they want.
+- Improve the result of the search.
 - The search term must be case insensitive.
 - The user can use more than one word.
 - The result of the search can be returned partially to improve performance.
